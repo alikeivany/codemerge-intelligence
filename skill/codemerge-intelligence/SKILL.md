@@ -1,4 +1,3 @@
-
 ---
 name: codemerge-intelligence
 description: Analyze, reconcile, and integrate software changes across multiple branches, modified files, shared code components, and interdependent modules. Detect duplicates and conflicts, analyze dependencies, validate integration results, and prepare patch-only delivery packages.
