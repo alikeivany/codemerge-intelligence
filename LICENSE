@@ -1,0 +1,128 @@
+# CodeMerge Intelligence Non-Commercial License (NC-1.0)
+
+**Project:** CodeMerge Intelligence  
+**Repository:** `alikeivany/codemerge-intelligence`  
+**Covered material:** The original CodeMerge Intelligence Skill and other project materials specifically identified as being offered under this license.  
+**Version:** NC-1.0
+
+Copyright (c) [YEAR] [RIGHTS HOLDER / ATTRIBUTION NAME]
+
+All rights not expressly granted below are reserved.
+
+## 1. Definitions
+
+**"Licensed Material"** means only the original material in this repository that the rights holder owns or is authorized to license and that is expressly offered under this license. It does not automatically include third-party software, libraries, trademarks, datasets, or other materials governed by separate terms.
+
+**"Skill"** means the CodeMerge Intelligence skill and its associated instructions and documentation covered by this license.
+
+**"Non-commercial use"** means use that is not undertaken to sell, license, commercially distribute, or provide paid third-party products or services based on the Licensed Material. The internal-use permission in Section 3 is a specific permission for an organization's own internal activities, subject to the restrictions in this license.
+
+**"Derivative Version"** means a modified, adapted, translated, or otherwise altered version of the Licensed Material.
+
+**"Rights Holder"** means the person or entity that owns the relevant rights and is authorized to grant this license.
+
+## 2. Grant of Non-Commercial Permission
+
+Subject to compliance with this license, the Rights Holder grants you a worldwide, non-exclusive, non-transferable, royalty-free permission to:
+
+1. Use the Licensed Material for personal, educational, research, and other non-commercial purposes.
+2. Study, copy, modify, adapt, and improve the Skill for permitted non-commercial purposes.
+3. Create and use Derivative Versions for permitted non-commercial purposes.
+4. Share and redistribute the original Licensed Material or Derivative Versions for non-commercial purposes, subject to the attribution and notice requirements in Section 4.
+
+This is a limited license, not a transfer of ownership.
+
+## 3. Internal Use by Companies and Organizations
+
+A company or other organization may use, copy, modify, adapt, and improve the Skill for its own internal operations, internal research, internal education, and internal software development.
+
+This internal-use permission is allowed even where the organization conducts business generally, provided that the Licensed Material is used internally and is not used in a way prohibited by Section 5.
+
+For clarity, this permission does not by itself authorize the organization to:
+
+- Include the Skill or a Derivative Version in a software product that it sells, licenses, or commercially distributes.
+- Use the Skill to create or deliver software or other deliverables for a paying third-party client.
+- Provide paid consulting, integration, development, support, or other services to third parties where the service is based on or materially uses the Skill.
+- Sell, sublicense, or commercially distribute the Skill or a Derivative Version.
+
+## 4. Attribution, Source Identification, and Change Notices
+
+Every copy or Derivative Version that is redistributed under this license must:
+
+1. Preserve existing copyright, authorship, and ownership notices.
+2. Clearly identify the original project as **CodeMerge Intelligence**.
+3. Identify the original source repository as `alikeivany/codemerge-intelligence`.
+4. Credit the original creator using the attribution name specified by the Rights Holder in the repository.
+5. Clearly state that the copy is modified when changes have been made.
+6. Include a brief description of the modifications, where reasonably practicable.
+7. Include a copy of this license or a clear reference to the complete license text.
+
+Do not remove, obscure, or misrepresent the original creator's attribution. Do not state or imply that the original creator authored, reviewed, approved, or endorses a Derivative Version unless separate written authorization says so.
+
+## 5. Commercial Restrictions
+
+Without prior written permission from the Rights Holder under a separate commercial license or written agreement, you must not:
+
+1. Incorporate the Skill or a Derivative Version into a paid, commercial, or revenue-generating software product, platform, application, or service.
+2. Sell, license, sublicense, rent, or commercially distribute the Skill or a Derivative Version, whether modified or unmodified.
+3. Use the Skill to develop, modify, integrate, or deliver software or other work for a third-party customer in exchange for payment or other commercial compensation.
+4. Provide paid consulting, development, integration, support, training, or other services to third parties where the service is based on or materially uses the Skill.
+5. Make the Skill or a Derivative Version available as a paid feature, paid add-on, or paid component of another product or service.
+
+A separate written permission must be obtained before the relevant commercial activity begins. Permission for one activity does not automatically authorize other commercial activities.
+
+Nothing in this section prohibits the internal organizational use expressly permitted by Section 3, provided that the Skill is not used for a prohibited paid third-party product, deliverable, or service.
+
+## 6. Redistribution of Derivative Versions
+
+Non-commercial redistribution of Derivative Versions is permitted only under this license and only if all requirements in Section 4 are met.
+
+You may not apply additional terms that remove or restrict the permissions granted by this license to recipients. You may not claim exclusive ownership of the original Licensed Material merely because you created a Derivative Version.
+
+## 7. Third-Party Materials and Contributions
+
+Third-party components remain subject to their own licenses and terms. This license does not grant rights to third-party materials that the Rights Holder does not own or control.
+
+If you contribute material to the project, you must have the right to submit it and must agree in writing on the terms under which it may be included and redistributed. Unless a separate written contribution agreement states otherwise, no assumption is made that a contribution is automatically covered by this license or that the project may commercially license it.
+
+## 8. Trademarks and Endorsement
+
+This license does not grant permission to use project names, logos, or trademarks in a manner that suggests sponsorship, endorsement, or official affiliation. Descriptive reference to the project for attribution is permitted.
+
+## 9. No Warranty
+
+To the maximum extent permitted by applicable law, the Licensed Material is provided **"AS IS"**, without warranties or conditions of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, title, and non-infringement.
+
+You are responsible for evaluating the Licensed Material and for the results of its use.
+
+## 10. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the Rights Holder will not be liable for any claim, damages, or other liability arising from, out of, or in connection with the Licensed Material or its use, including direct, indirect, incidental, special, or consequential loss.
+
+Nothing in this license excludes or limits liability where such exclusion or limitation is not permitted by applicable law.
+
+## 11. Termination
+
+Your permissions under this license terminate automatically if you materially breach its terms. Where the breach is capable of remedy, the Rights Holder may, where required by applicable law, provide written notice and a reasonable opportunity to cure it.
+
+Upon termination, you must stop the activity that is outside the permissions granted by this license. Rights and obligations that by their nature should survive termination will remain in effect.
+
+## 12. Requests for Commercial Permission
+
+To request commercial permission, contact the Rights Holder through the official contact method published in the project repository. Do not assume that a request has been approved unless written permission is expressly granted by an authorized rights holder.
+
+**Commercial permission contact:** [ADD AN OFFICIAL CONTACT EMAIL OR CONTACT URL]
+
+## 13. General Terms
+
+This license applies only to the extent that the Rights Holder owns or controls the relevant rights in the Licensed Material. If any provision is held unenforceable, the remaining provisions will continue to apply to the extent permitted by law.
+
+This license does not establish patent rights, trademark ownership, or government registration. Applicable law may affect the interpretation and enforceability of its terms.
+
+---
+
+**Project:** CodeMerge Intelligence  
+**Repository:** `alikeivany/codemerge-intelligence`  
+**License:** CodeMerge Intelligence Non-Commercial License (NC-1.0)  
+**Rights Holder / Attribution:** [CONFIRM THE EXACT ATTRIBUTION NAME]
+
