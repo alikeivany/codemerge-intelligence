@@ -21,7 +21,7 @@
 
 CodeMerge aims to go beyond ordinary file comparison and basic code merging.
 
-It analyzes changes across the entire project, identifies shared code and interdependent modifications, and helps produce a consistent integrated result.
+The planned system is designed to analyze changes across the entire project, identify shared code and interdependent modifications, and help produce a consistent integrated result.
 
 ## Technology Strategy
 
@@ -55,7 +55,7 @@ When redistributing permitted copies or derivative versions, retain the original
 
 ## License and Usage Summary
 
-This project is provided under the **CodeMerge Intelligence Non-Commercial License (NC-1.0)**. Read the repository-root [`LICENSE`](LICENSE) file for the complete terms.
+The CodeMerge Intelligence Skill and other original project materials expressly identified as covered are provided under the **CodeMerge Intelligence Non-Commercial License (NC-1.0)**. Read the repository-root [`LICENSE`](LICENSE) file for the complete terms.
 
 In summary:
 
