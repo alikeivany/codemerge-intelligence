@@ -209,32 +209,61 @@ Do not use timestamps alone to decide whether a change is new or already
 integrated. Prefer Git ancestry, commit identifiers, patch comparison,
 and code-level evidence.
 
-## 9. Code Modification Rules
 
-Follow PYTHON-CODE-FIX-X12 principles for Python projects. Apply
-equivalent language-specific practices to other supported languages.
+## 9. Python Code Modification Rules
 
-For each code modification, identify:
+For Python projects, apply the following rules:
 
+### 9.1 Project Inspection
+- Inspect the existing Python version, project structure, dependencies, and configuration before making changes.
+- Follow the project's existing coding conventions and architecture.
+- Do not assume unavailable configurations, dependencies, or runtime versions.
+
+### 9.2 Minimal and Controlled Changes
+- Make the smallest complete change that satisfies the requirement.
+- Preserve existing functionality, public interfaces, function signatures, and data contracts unless explicitly approved.
+- Avoid unnecessary file rewrites, unrelated refactoring, and formatting changes.
+- Do not remove existing functionality without documenting the impact and obtaining approval.
+
+### 9.3 Code Quality
+- Follow established project conventions.
+- When no conventions are defined, follow relevant PEP 8 practices.
+- Use clear names and maintain readable, maintainable code.
+- Use type annotations and documentation where appropriate and compatible with the project's Python version.
+- Avoid unnecessary complexity and duplicated logic.
+
+### 9.4 Error and Resource Handling
+- Handle exceptions explicitly and appropriately.
+- Do not silently suppress unexpected errors.
+- Avoid bare exception handling unless specifically justified.
+- Use context managers for files, database connections, and other managed resources where applicable.
+- Preserve existing error-handling behavior unless a change is required and approved.
+
+### 9.5 Dependency and Security Control
+- Do not add, remove, or upgrade dependencies without establishing the need and obtaining required approval.
+- Avoid unsafe execution and deserialization practices.
+- Never expose credentials, access tokens, private keys, or sensitive configuration values.
+- Validate untrusted input at appropriate boundaries.
+
+### 9.6 Testing and Regression Prevention
+- Run applicable tests for modified functions, modules, and dependent components.
+- Add or update focused tests where practical.
+- Include relevant normal, boundary, and error-handling cases.
+- Check that existing approved behavior remains intact.
+- Record test commands and actual results.
+- Never report unexecuted tests as successful.
+
+### 9.7 Change Documentation
+For every Python modification, identify:
 - Exact file path.
-- Class, function, method, or component name.
-- Modification scope.
+- Modified class, function, or method.
+- Modification scope and reason.
 - Related dependencies and callers.
 - Expected behavior before and after the change.
-- Original and final line counts when useful.
+- Relevant validation and test results.
 
-Prefer precise modifications over unnecessary rewrites.
+Follow the database protection requirements in Section 10 whenever Python changes affect database operations or stored data.
 
-Preserve established architecture, naming conventions, interfaces, and
-existing functionality.
-
-Do not replace an entire file when a smaller safe modification is
-sufficient. When a complete replacement file is required for delivery,
-ensure it is based on the actual current file and includes all approved
-existing behavior.
-
-Do not invent missing code, APIs, schema objects, or project
-conventions. Mark unknowns and request source material when needed.
 
 ## 10. Database and Historical Data Safety
 
