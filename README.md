@@ -4,7 +4,7 @@
 
 **CodeMerge Intelligence** is a platform designed to analyze, reconcile, and integrate software changes across multiple branches, files, and interdependent modules.
 
-## Core Capabilities
+## Planned Core Capabilities
 
 - Multi-Branch Code Integration
 - Global Shared-Code Reconciliation
